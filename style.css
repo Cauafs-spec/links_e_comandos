@@ -1,0 +1,94 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+header {
+  display: flex;
+  gap: 500px;
+
+  background-color: #930001;
+}
+
+header h1 {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 200px;
+}
+ul {
+  list-style: none;
+}
+h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+li {
+  text-decoration: none;
+}
+
+.links {
+  background-color: #930001;
+  margin-top: 100px;
+
+  display: flex;
+  flex-direction: column;
+  position: relative; /* necessário para o h2 absoluto */
+  padding-top: 60px; /* espaço para o h2 não cobrir a lista */
+  height: 300px;
+}
+
+.links h2 {
+  color: white;
+  background-color: black;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+  top: -50px; /* sobe metade da altura */
+  left: 50%;
+  transform: translateX(-50%); /* centraliza perfeitamente */
+}
+a {
+  text-decoration: NONE;
+  color: white;
+}
+
+.comandos {
+  background-color: #930001;
+  margin-top: 100px;
+
+  display: flex;
+  flex-direction: column;
+  position: relative; /* necessário para o h2 absoluto */
+  padding-top: 60px; /* espaço para o h2 não cobrir a lista */
+  height: 300px;
+  color: white;
+}
+
+.comandos h2 {
+  color: white;
+  background-color: black;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+  top: -50px; /* sobe metade da altura */
+  left: 50%;
+  transform: translateX(-50%); /* centraliza perfeitamente */
+}
